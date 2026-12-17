@@ -1,4 +1,4 @@
-// ?  Write a in C++ program to check the upper and lower limits of integers. data types.
+// ?  Write a C++ program to check the upper and lower limits of integers. data types.
 // TODO: Sample Output:
 // * The maximum limit of int data type : 2147483647
 // * The minimum limit of int data type : -2147483648
@@ -18,3 +18,19 @@
 // ! https://www.w3resource.com/cpp-exercises/basic/cpp-basic-exercise-5.php
 
 // TODO: Start Your Solve Here
+
+// int +-
+// unisigned int 
+// long long +-
+
+#include <iostream>
+#include <limits>
+using namespace std;
+
+
+
+int main(){
+
+	cout << numeric_limits<int>::max() << "\n";
+    cout << numeric_limits<int>::min() << "\n";
+}
