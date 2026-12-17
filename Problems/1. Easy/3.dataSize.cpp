@@ -11,3 +11,17 @@
 // ! https://www.w3resource.com/cpp-exercises/basic/cpp-basic-exercise-3.php
 
 // TODO: Start Your Solve Here
+
+#include <iostream>
+using namespace std;
+
+int main() {
+	cout << "The size of an integer is: " << sizeof(int) << " Bytes \n";
+	cout << "The size of a short is: " << sizeof(short) << " Bytes \n";
+        cout << "The size of a long is: " << sizeof(long) << " Bytes \n";
+        cout << "The size of a long long is: " << sizeof(long long) << " Bytes \n";
+        cout << "The size of a float is: " << sizeof(float) << " Bytes \n";
+        cout << "The size of a double is: " << sizeof(double) << " Bytes \n";
+        cout << "The size of a long double is: " << sizeof(long double) << " Bytes \n";
+        cout << "The size of a bool is: " << sizeof(bool) << " Bytes \n";
+}
