@@ -25,12 +25,26 @@
 
 #include <iostream>
 #include <limits>
+#include <climits>
 using namespace std;
-
 
 
 int main(){
 
-	cout << numeric_limits<int>::max() << "\n";
-    cout << numeric_limits<int>::min() << "\n";
+	cout << "The maximum limit of int data type : " << numeric_limits<int>::max() << "\n";
+    cout << "The minimum limit of int data type : " << numeric_limits<int>::min() << "\n";
+    cout << "The maximum limit of unsigned int data type : " << numeric_limits<unsigned int>::max() << "\n";
+    cout << "The minimum limit of unsigned int data type : " << numeric_limits<unsigned int>::min() << "\n";
+    cout << "The maximum limit of long long data type : " << numeric_limits<long long>::max() << "\n";
+    cout << "The maximum limit of long long data type : " << numeric_limits<long long>::max() << "\n";
+    cout << "The minimum limit of unsigned long long data type : " << numeric_limits<unsigned long long>::max() << "\n";
+    cout << "The minimum limit of unsigned long long data type : " << numeric_limits<unsigned long long>::min() << "\n";
+    cout << "The bits contained in char data type : " << CHAR_BIT << "\n";                                  // + unary, returns the value unchanged, otherwise returns ASCII.
+    cout << "The maximum limit of char data type : " << +numeric_limits<char>::max() << "\n";
+    cout << "The minimum limit of char data type : " << +numeric_limits<char>::min() << "\n";
+    cout << "The maximum limit of signed char data type : " << +numeric_limits<signed char>::max() << "\n";
+    cout << "The minimum limit of signed char data type : " << +numeric_limits<signed char>::min() << "\n";
+    cout << "The maximum limit of unsigned char data type : " << +numeric_limits<unsigned char>::min() << "\n";
+    cout << "The minimum limit of unsigned char data type : " << +numeric_limits<unsigned char>::min() << "\n";
+
 }
