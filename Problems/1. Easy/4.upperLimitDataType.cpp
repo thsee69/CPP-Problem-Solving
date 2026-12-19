@@ -44,7 +44,8 @@ int main(){
     cout << "The minimum limit of char data type : " << +numeric_limits<char>::min() << "\n";
     cout << "The maximum limit of signed char data type : " << +numeric_limits<signed char>::max() << "\n";
     cout << "The minimum limit of signed char data type : " << +numeric_limits<signed char>::min() << "\n";
-    cout << "The maximum limit of unsigned char data type : " << +numeric_limits<unsigned char>::min() << "\n";
-    cout << "The minimum limit of unsigned char data type : " << +numeric_limits<unsigned char>::min() << "\n";
+    cout << "The maximum limit of unsigned char data type : " << +numeric_limits<unsigned char>::max() << "\n";
+    cout << "The maximum limit of short data type : " << numeric_limits<short>::max() << "\n";
+    cout << "The minimum limit of short data type : " << numeric_limits<short>::min() << "\n";
 
 }

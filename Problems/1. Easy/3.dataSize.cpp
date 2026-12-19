@@ -16,12 +16,13 @@
 using namespace std;
 
 int main() {
-	cout << "The size of an integer is: " << sizeof(int) << " Bytes \n";
-	cout << "The size of a short is: " << sizeof(short) << " Bytes \n";
-        cout << "The size of a long is: " << sizeof(long) << " Bytes \n";
-        cout << "The size of a long long is: " << sizeof(long long) << " Bytes \n";
-        cout << "The size of a float is: " << sizeof(float) << " Bytes \n";
-        cout << "The size of a double is: " << sizeof(double) << " Bytes \n";
-        cout << "The size of a long double is: " << sizeof(long double) << " Bytes \n";
-        cout << "The size of a bool is: " << sizeof(bool) << " Bytes \n";
+	cout << "The sizeof(integer) is: " << sizeof(int) << " Bytes \n";
+	cout << "The sizeof(short) is: " << sizeof(short) << " Bytes \n";
+        cout << "The sizeof(long) is: " << sizeof(long) << " Bytes \n";
+        cout << "The sizeof(long long) is: " << sizeof(long long) << " Bytes \n";
+        cout << "The sizeof(float) is: " << sizeof(float) << " Bytes \n";
+        cout << "The sizeof(double) is: " << sizeof(double) << " Bytes \n";
+        cout << "The sizeof(long double) is: " << sizeof(long double) << " Bytes \n";
+        cout << "The sizeof(bool) is: " << sizeof(bool) << " Bytes \n";
+        cout << "The sizeof(char) is: " << sizeof(char) << " Bytes \n";
 }
