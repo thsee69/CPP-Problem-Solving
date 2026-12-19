@@ -19,9 +19,8 @@
 
 // TODO: Start Your Solve Here
 
-// int +-
-// unisigned int 
-// long long +-
+// Optionally I can use the c macros: INT_MAX, SCHAR_MAX etc.. I prefer following modern standards, 
+// but would of been helpful to know of these prior to starting
 
 #include <iostream>
 #include <limits>
@@ -30,22 +29,25 @@ using namespace std;
 
 
 int main(){
-
-	cout << "The maximum limit of int data type : " << numeric_limits<int>::max() << "\n";
-    cout << "The minimum limit of int data type : " << numeric_limits<int>::min() << "\n";
-    cout << "The maximum limit of unsigned int data type : " << numeric_limits<unsigned int>::max() << "\n";
-    cout << "The minimum limit of unsigned int data type : " << numeric_limits<unsigned int>::min() << "\n";
-    cout << "The maximum limit of long long data type : " << numeric_limits<long long>::max() << "\n";
-    cout << "The maximum limit of long long data type : " << numeric_limits<long long>::max() << "\n";
-    cout << "The minimum limit of unsigned long long data type : " << numeric_limits<unsigned long long>::max() << "\n";
-    cout << "The minimum limit of unsigned long long data type : " << numeric_limits<unsigned long long>::min() << "\n";
-    cout << "The bits contained in char data type : " << CHAR_BIT << "\n";                                  // + unary, returns the value unchanged, otherwise returns ASCII.
-    cout << "The maximum limit of char data type : " << +numeric_limits<char>::max() << "\n";
-    cout << "The minimum limit of char data type : " << +numeric_limits<char>::min() << "\n";
-    cout << "The maximum limit of signed char data type : " << +numeric_limits<signed char>::max() << "\n";
-    cout << "The minimum limit of signed char data type : " << +numeric_limits<signed char>::min() << "\n";
-    cout << "The maximum limit of unsigned char data type : " << +numeric_limits<unsigned char>::max() << "\n";
-    cout << "The maximum limit of short data type : " << numeric_limits<short>::max() << "\n";
-    cout << "The minimum limit of short data type : " << numeric_limits<short>::min() << "\n";
-
+    cout << "+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++" << endl;
+    cout << " >> A simple program to output the maximum and minimum values of each type" << endl;
+    cout << " >> Author: TA" << endl;
+    cout << "+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++" << endl;
+    cout << "+ The maximum limit of int data type : " << numeric_limits<int>::max() << "\n";
+    cout << "+ The minimum limit of int data type : " << numeric_limits<int>::min() << "\n";
+    cout << "+ The maximum limit of unsigned int data type : " << numeric_limits<unsigned int>::max() << "\n";
+    cout << "+ The minimum limit of unsigned int data type : " << numeric_limits<unsigned int>::min() << "\n";
+    cout << "+ The maximum limit of long long data type : " << numeric_limits<long long>::max() << "\n";
+    cout << "+ The maximum limit of long long data type : " << numeric_limits<long long>::max() << "\n";
+    cout << "+ The minimum limit of unsigned long long data type : " << numeric_limits<unsigned long long>::max() << "\n";
+    cout << "+ The minimum limit of unsigned long long data type : " << numeric_limits<unsigned long long>::min() << "\n";
+    cout << "+ The bits contained in char data type : " << CHAR_BIT << "\n";                                  // + unary, returns the value unchanged, otherwise returns ASCII.
+    cout << "+ The maximum limit of char data type : " << +numeric_limits<char>::max() << "\n";
+    cout << "+ The minimum limit of char data type : " << +numeric_limits<char>::min() << "\n";
+    cout << "+ The maximum limit of signed char data type : " << +numeric_limits<signed char>::max() << "\n";
+    cout << "+ The minimum limit of signed char data type : " << +numeric_limits<signed char>::min() << "\n";
+    cout << "+ The maximum limit of unsigned char data type : " << +numeric_limits<unsigned char>::max() << "\n";
+    cout << "+ The maximum limit of short data type : " << numeric_limits<short>::max() << "\n";
+    cout << "+ The minimum limit of short data type : " << numeric_limits<short>::min() << "\n";
+    cout << "+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++" << endl;
 }
